@@ -12,7 +12,7 @@ const TEXTS = {
     english: 'English',
     japanese: 'Japanese',
     mandarin: 'Mandarin',
-    cantonese: 'Cantonese',
+    shanghainese: 'Shanghainese',
     zhihu: 'Zhihu',
     github: 'Github',
     likes: 'Total likes',
@@ -36,7 +36,7 @@ const TEXTS = {
     english: '英语',
     japanese: '日语',
     mandarin: '普通话',
-    cantonese: '粤语',
+    shanghainese: '吴语',
     zhihu: '知乎',
     github: 'Github',
     likes: '获赞数',
@@ -112,7 +112,7 @@ const LANGUAGE_ITEMS = [
   { nameKey: 'english', levelKey: 'proficient' },
   { nameKey: 'japanese', levelKey: 'intermediate' },
   { nameKey: 'mandarin', levelKey: 'native' },
-  { nameKey: 'cantonese', levelKey: 'beginner' },
+  { nameKey: 'shanghainese', levelKey: 'native' },
 ]
 
 const SOCIALS = [
@@ -205,7 +205,7 @@ const buildEducationPage = () => {
           <table cellspacing="0" cellpadding="0" border="0">
             <tbody>
               <tr>
-                <td class="skill"><strong class="txt3">${skill.name}</strong></td>
+                <td class="skill"><strong class="txt3">${skill.name || texts[skill.nameKey]}</strong></td>
                 <td valign="top"><span class="skbg"><span class="skco">${levels[skill.levelKey]}</span></span></td>
               </tr>
             </tbody>
