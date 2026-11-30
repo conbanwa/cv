@@ -633,8 +633,8 @@ function renderDynamicContent() {
 
 $(document).ready(() => {
   isDomReady = true
-  let ifrs = ['personal', 'personalHO', 'open', 'education']
-  let ifrHeights = [1390, 1390, 1560, 870]
+  let ifrs = ['personal', 'open', 'education']
+  let ifrHeights = [1390, 1560, 870]
 
   const normalizeIframeHeight = (height) => {
     const parsed = parseInt(height, 10)
@@ -655,6 +655,21 @@ $(document).ready(() => {
     ].filter((value) => typeof value === 'number' && value > 0)
 
     return values.length ? Math.max(...values) : 0
+  }
+
+  const $personalHO = $('iframe.personalHO')
+  if ($personalHO.length) {
+    $personalHO.attr({
+      align: 'center',
+      width: '100%',
+      scrolling: 'no',
+      frameborder: 'no',
+      border: '0',
+      marginwidth: '0',
+      marginheight: '0',
+      src: 'personalHO.html',
+      height: 1390,
+    })
   }
 
   ifrs.forEach((ifr, i) => {
