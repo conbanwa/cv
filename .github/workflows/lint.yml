@@ -2,7 +2,7 @@ name: Super-Linter
 
 on:  # 触发条件
   push:
-    branches: [ main, master ]  # 主分支推送时触发
+    # branches: [ main, master ]  # 主分支推送时触发
   pull_request:
     branches: [ main, master ]  # PR提交时触发
 
