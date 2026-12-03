@@ -1,5 +1,41 @@
 'use strict'
 
+function showErrorPrompt(error) {
+  if (typeof window === 'undefined') return
+
+  const detail = error && (error.message || error.reason || error)
+  const message = '页面发生错误：' + (detail ? String(detail) : '未知错误')
+
+  if (window.alert && typeof window.alert === 'function') {
+    try {
+      window.alert(message)
+    } catch (_) {
+      // If a host environment disables alert(), keep the original error observable.
+      console.error(message)
+    }
+  } else {
+    console.error(message)
+  }
+}
+
+window.__tribrickErrorPromptRegistered = true
+window.addEventListener('error', function (event) {
+  window.alert('页面发生错误：' + (event.message || event.error || '未知错误'))
+})
+window.addEventListener('unhandledrejection', function (event) {
+  window.alert('页面发生错误：' + (event.reason || '未知 Promise 错误'))
+})
+
+if (typeof window !== 'undefined' && !window.__tribrickErrorPromptRegistered) {
+  window.__tribrickErrorPromptRegistered = true
+  window.addEventListener('error', (event) => {
+    showErrorPrompt(event.error || event.message)
+  })
+  window.addEventListener('unhandledrejection', (event) => {
+    showErrorPrompt(event.reason)
+  })
+}
+
 // Global language setting (default: 'en', can be 'zh')
 let currentLanguage = 'en'
 
@@ -553,6 +589,9 @@ function renderDynamicContent() {
   })
 
   works.forEach((j) => {
+    if (currentLanguage === 'zh' && typeof j.descriptionZH === 'undefined') {
+      throw new Error('缺少中文工作描述: ' + (j.cls || j.title || '未知工作经历'))
+    }
     // Select description based on current language
     const description = currentLanguage === 'zh' ? j.descriptionZH : j.descriptionEN
     // build description for work entry
