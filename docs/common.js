@@ -355,70 +355,50 @@ const works = [
     title: 'Full Stack Engineer',
     titleZH: '全栈工程师',
     time: '2021/2 ~ 2021/12',
-    affiliated:
-      'https://media.licdn.com/dms/image/v2/C4E0BAQEpiPiXLqi9Rw/company-logo_200_200/company-logo_200_200/0/1631311837863?e=2147483647&v=beta&t=rngfG1Hw6GJ34ht2J72BhzbdI3fkka5ciT7WbI-XAKc',
-    descriptionEN: `
-      <li>Corely responsible for designing, implementing, and maintaining the B-side IoT (Internet of Things) device management platform.</li>
-      <li>Collaborated closely with designers, clients, and backend developers to realize product user interfaces, interaction flows, and core features end-to-end.</li>
-      <li>Continuously optimized front-end user experience and page response speed, while heavily tuning backend server-side code execution and high-frequency IoT data processing efficiency.</li>
-      <li>Developed, expanded, and maintained reusable front-end component libraries and high-performance backend API services.</li>
-      <li>Led cross-team communication and department coordination to ensure smooth and efficient delivery of responsible business modules.</li>
-      <li><strong>Technical Stack:</strong> Golang, Gin, Beego, MySQL, Vue, Ant Design, JavaScript, HTML, CSS</li>
-    `,
-    descriptionZH: `
-      <li>负责设计、实现和维护 B 端物联网设备管理平台。</li>
-      <li>与设计师、客户和后端开发人员紧密协作，实现产品界面、交互流程和核心功能的端到端交付。</li>
-      <li>持续优化前端用户体验和页面响应速度，同时深入调优后端服务器代码执行和高频物联网数据处理效率。</li>
-      <li>开发、扩展并维护可复用前端组件库和高性能后端 API 服务。</li>
-      <li>领导跨团队沟通与部门协调，确保负责业务模块平稳高效交付。</li>
-      <li><strong>技术栈：</strong>Golang, Gin, Beego, MySQL, Vue, Ant Design, JavaScript, HTML, CSS</li>
-    `,
+    affiliated: 'https://media.licdn.com/dms/image/v2/C4E0BAQEpiPiXLqi9Rw/company-logo_200_200/company-logo_200_200/0/1631311837863?e=2147483647&v=beta&t=rngfG1Hw6GJ34ht2J72BhzbdI3fkka5ciT7WbI-XAKc',
+    descriptionEN: {
+      lead: 'Corely responsible for designing, implementing, and maintaining the B-side IoT (Internet of Things) device management platform.',
+      bullets: [
+        'Collaborated closely with designers, clients, and backend developers to realize product user interfaces, interaction flows, and core features end-to-end.',
+        'Continuously optimized front-end user experience and page response speed, while heavily tuning backend server-side code execution and high-frequency IoT data processing efficiency.',
+        'Developed, expanded, and maintained reusable front-end component libraries and high-performance backend API services.',
+        'Led cross-team communication and department coordination to ensure smooth and efficient delivery of responsible business modules.',
+        'Technical Stack: Golang, Gin, Beego, MySQL, Vue, Ant Design, JavaScript, HTML, CSS',
+      ],
+    },
+    descriptionZH: {
+      lead: '负责设计、实现和维护 B 端物联网设备管理平台。',
+      bullets: [
+        '与设计师、客户和后端开发人员紧密协作，实现产品界面、交互流程和核心功能的端到端交付。',
+        '持续优化前端用户体验和页面响应速度，同时深入调优后端服务器代码执行和高频物联网数据处理效率。',
+        '开发、扩展并维护可复用前端组件库和高性能后端 API 服务。',
+        '主导跨团队沟通与部门协调，确保负责业务模块平稳高效地交付。',
+        '技术栈：Golang, Gin, Beego, MySQL, Vue, Ant Design, JavaScript, HTML, CSS',
+      ],
+    },
   },
   {
     cls: 'Wood',
     title: 'Go Development Engineer',
     titleZH: 'Go 开发工程师',
     time: '2017/12 ~ 2021/2',
-    affiliated:
-      'https://bkimg.cdn.bcebos.com/pic/3bf33a87e950352ad7e150e15d43fbf2b3118b52?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,w_335',
-    descriptionEN: `
-      <li>Aligned with the company's product development directions, corely responsible for the architectural design, coding, and development of WEB servers.</li>
-      <li>Actively participated in requirement design, technical review, architecture discussion, and led full backend code refactoring and optimization.</li>
-      <li>Executed high-quality unit testing to ensure delivery readiness, and troubleshot critical production environment issues, bug fixes, and performance bottlenecks in high-concurrency scenarios.</li>
-      <li><strong>Technical Stack:</strong> Go, Gin, Python, MySQL, Vue, Bootstrap</li>
-    `,
-    descriptionZH: `
-      <li>根据公司产品发展方向，负责 WEB 服务器的架构设计、编码与开发。</li>
-      <li>积极参与需求设计、技术评审、架构讨论，并主导后端代码重构与优化。</li>
-      <li>执行高质量单元测试以保障交付准备，排查高并发场景下关键生产问题、Bug 修复与性能瓶颈。</li>
-      <li><strong>技术栈：</strong>Go, Gin, Python, MySQL, Vue, Bootstrap</li>
-    `,
-  },
-  {
-    cls: 'Hyeco',
-    title: 'Full Stack Engineer',
-    time: '2021/2 ~ 2021/12',
-    affiliated: 'https://media.licdn.com/dms/image/v2/C4E0BAQEpiPiXLqi9Rw/company-logo_200_200/company-logo_200_200/0/1631311837863?e=2147483647&v=beta&t=rngfG1Hw6GJ34ht2J72BhzbdI3fkka5ciT7WbI-XAKc',
-    description: `
-      <li>Corely responsible for designing, implementing, and maintaining the B-side IoT (Internet of Things) device management platform.</li>
-      <li>Collaborated closely with designers, clients, and backend developers to realize product user interfaces, interaction flows, and core features end-to-end.</li>
-      <li>Continuously optimized front-end user experience and page response speed, while heavily tuning backend server-side code execution and high-frequency IoT data processing efficiency.</li>
-      <li>Developed, expanded, and maintained reusable front-end component libraries and high-performance backend API services.</li>
-      <li>Led cross-team communication and department coordination to ensure smooth and efficient delivery of responsible business modules.</li>
-      <li><strong>Technical Stack:</strong> Golang, Gin, Beego, MySQL, Vue, Ant Design, JavaScript, HTML, CSS</li>
-    `,
-  },
-  {
-    cls: 'Wood',
-    title: 'Go Development Engineer',
-    time: '2017/12 ~ 2021/2',
     affiliated: 'https://bkimg.cdn.bcebos.com/pic/3bf33a87e950352ad7e150e15d43fbf2b3118b52?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,w_335',
-    description: `
-      <li>Aligned with the company's product development directions, corely responsible for the architectural design, coding, and development of WEB servers.</li>
-      <li>Actively participated in requirement design, technical review, architecture discussion, and led full backend code refactoring and optimization.</li>
-      <li>Executed high-quality unit testing to ensure delivery readiness, and troubleshot critical production environment issues, bug fixes, and performance bottlenecks in high-concurrency scenarios.</li>
-      <li><strong>Technical Stack:</strong> Go, Gin, Python, MySQL, Vue, Bootstrap</li>
-    `,
+    descriptionEN: {
+      lead: "Aligned with the company's product development directions, corely responsible for the architectural design, coding, and development of WEB servers.",
+      bullets: [
+        'Actively participated in requirement design, technical review, architecture discussion, and led full backend code refactoring and optimization.',
+        'Executed high-quality unit testing to ensure delivery readiness, and troubleshot critical production environment issues, bug fixes, and performance bottlenecks in high-concurrency scenarios.',
+        'Technical Stack: Go, Gin, Python, MySQL, Vue, Bootstrap',
+      ],
+    },
+    descriptionZH: {
+      lead: '根据公司产品发展方向，负责 WEB 服务器的架构设计、编码与开发。',
+      bullets: [
+        '积极参与需求设计、技术评审、架构讨论，并主导后端代码重构与优化。',
+        '执行高质量单元测试以保障交付准备，排查高并发场景下关键生产问题、Bug 修复与性能瓶颈。',
+        '技术栈：Go, Gin, Python, MySQL, Vue, Bootstrap',
+      ],
+    },
   },
   {
     cls: 'ACCU',
@@ -681,19 +661,16 @@ $(document).ready(() => {
   }
 
   const getIframePageHeight = (iframe) => {
-    const doc = iframe.contentDocument || (iframe.contentWindow && iframe.contentWindow.document)
-    if (!doc) return 0
-
     const values = [
-      doc.documentElement && doc.documentElement.scrollHeight,
-      doc.body && doc.body.scrollHeight,
-      doc.documentElement && doc.documentElement.offsetHeight,
-      doc.body && doc.body.offsetHeight,
-      doc.documentElement && doc.documentElement.clientHeight,
-      doc.body && doc.body.clientHeight,
+      document.documentElement && document.documentElement.scrollHeight,
+      document.body && document.body.scrollHeight,
+      document.documentElement && document.documentElement.offsetHeight,
+      document.body && document.body.offsetHeight,
+      document.documentElement && document.documentElement.clientHeight,
+      document.body && document.body.clientHeight,
     ].filter((value) => typeof value === 'number' && value > 0)
 
-    return values.length ? Math.max(...values) : 0
+    return values.length ? Math.min(...values) : 0
   }
 
   const $personalHO = $('iframe.personalHO')

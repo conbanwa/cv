@@ -256,19 +256,18 @@ $(document).ready(() => {
   }
 
   const getIframePageHeight = (iframe) => {
-    const doc = iframe.contentDocument || (iframe.contentWindow && iframe.contentWindow.document)
-    if (!doc) return 0
+    if (!document) return 0
 
     const values = [
-      doc.documentElement && doc.documentElement.scrollHeight,
-      doc.body && doc.body.scrollHeight,
-      doc.documentElement && doc.documentElement.offsetHeight,
-      doc.body && doc.body.offsetHeight,
-      doc.documentElement && doc.documentElement.clientHeight,
-      doc.body && doc.body.clientHeight,
+      document.documentElement && document.documentElement.scrollHeight,
+      document.body && document.body.scrollHeight,
+      document.documentElement && document.documentElement.offsetHeight,
+      document.body && document.body.offsetHeight,
+      document.documentElement && document.documentElement.clientHeight,
+      document.body && document.body.clientHeight,
     ].filter((value) => typeof value === 'number' && value > 0)
 
-    return values.length ? Math.max(...values) : 0
+    return values.length ? Math.min(...values) : 0
   }
 
   ifrs.forEach((ifr, i) => {
