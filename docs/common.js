@@ -129,7 +129,7 @@ const projects = [
         'Ported core fusion algorithms to HarmonyOS Native C++ (NDK), directly subscribing to the low-level HarmonyOS Sensor Service to bypass NAPI serialization bottlenecks for high-frequency IMU data streams.',
       ],
       result:
-        'Achieved sub-degree attitude accuracy under both static and high-dynamic scenarios; successfully slashed CPU compute overhead and power consumption on HarmonyOS devices, eliminating thermal throttling.',
+        'Achieved sub-degree attitude accuracy under both static and high-dynamic scenarios; reduced CPU utilization and power consumption on HarmonyOS devices, eliminating thermal throttling.',
     },
     descriptionZH: {
       situation: '原水平仪依赖重力感应，在动态加速度状态下会出现倾斜失效问题，严重影响移动端设备姿态估计的准确性。',
@@ -142,25 +142,6 @@ const projects = [
       ],
       result:
         '在静态和高动态场景下均实现了亚度（Sub-degree）级的姿态估计精度；成功大幅降低了鸿蒙设备上的 CPU 计算开销与功耗，彻底消除了长时间校准任务中的发热降频现象。',
-    },
-  },
-  {
-    cls: 'inclinometer',
-    title: 'Inclinometer Calibration System',
-    time: '2024/7 ~ 2024/8',
-    affiliated: 'Huawei',
-    description: {
-      situation:
-        'The original inclinometer relied on gravity sensing and produced tilt errors during acceleration, causing measurement failure and severely degrading dynamic attitude estimation accuracy.',
-      actions: [
-        'Formulated a rigid-body kinematic model to decouple true gravity from dynamic inertial noise, isolating centripetal ω × (ω × r) and tangential α × r accelerations during rapid rotation.',
-        'Implemented a delayed-state magnetometer calibration loop coupled with a complementary filter to bound long-term heading drift without inducing phase lag.',
-        'Developed a real-time kinematic state machine to dynamically toggle HarmonyOS sensor sampling rates (50Hz ↔ 200Hz) and algorithm complexity based on acceleration variance.',
-        'Optimized the tracking architecture by replacing a high-overhead double-integration loop with a first-order gyroscope integration (∫ω dt) for steady states, eliminating derivative noise amplification.',
-        'Ported core fusion algorithms to HarmonyOS Native C++ (NDK), directly subscribing to the low-level HarmonyOS Sensor Service to bypass NAPI serialization bottlenecks for high-frequency IMU data streams.',
-      ],
-      result:
-        'Achieved sub-degree attitude accuracy under both static and high-dynamic scenarios; successfully slashed CPU compute overhead and power consumption on HarmonyOS devices, eliminating thermal throttling.',
     },
   },
   {
@@ -265,7 +246,7 @@ const works = [
     cls: 'Huawei',
     title: 'Open Harmony Senior Developer(OD)',
     titleZH: 'Open Harmony 高级开发工程师(OD)',
-    time: '2023/4 ~ Present',
+    time: '2023/4 ~ 2026/3',
     affiliated: 'https://pic1.zhimg.com/v2-e4d64b5e553899079c856727e6f12eae_xll.jpg',
     descriptionEN: {
       lead: 'Worked in Huawei media department on Open Harmony Next mobile application development, focusing on ArkTS/ArkWeb/ArkUI and enterprise-grade mobile delivery.',
@@ -371,7 +352,7 @@ const works = [
     time: '2021/2 ~ 2021/12',
     affiliated: 'https://media.licdn.com/dms/image/v2/C4E0BAQEpiPiXLqi9Rw/company-logo_200_200/company-logo_200_200/0/1631311837863?e=2147483647&v=beta&t=rngfG1Hw6GJ34ht2J72BhzbdI3fkka5ciT7WbI-XAKc',
     descriptionEN: {
-      lead: 'Corely responsible for designing, implementing, and maintaining the B-side IoT (Internet of Things) device management platform.',
+      lead: 'Primarily responsible for designing, implementing, and maintaining the B-side IoT (Internet of Things) device management platform.',
       bullets: [
         'Collaborated closely with designers, clients, and backend developers to realize product user interfaces, interaction flows, and core features end-to-end.',
         'Continuously optimized front-end user experience and page response speed, while heavily tuning backend server-side code execution and high-frequency IoT data processing efficiency.',
@@ -400,7 +381,7 @@ const works = [
     time: '2017/12 ~ 2021/2',
     affiliated: 'https://bkimg.cdn.bcebos.com/pic/3bf33a87e950352ad7e150e15d43fbf2b3118b52?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,w_335',
     descriptionEN: {
-      lead: "Aligned with the company's product development directions, corely responsible for the architectural design, coding, and development of WEB servers.",
+      lead: "Aligned with the company's product development directions, primarily responsible for the architectural design, coding, and development of WEB servers.",
       bullets: [
         'Actively participated in requirement design, technical review, architecture discussion, and led full backend code refactoring and optimization.',
         'Owned backend architecture across core products: service decomposition, API contracts and module decoupling, so feature changes stayed local instead of rippling across services.',
