@@ -687,7 +687,7 @@ function renderDynamicContent() {
 $(document).ready(() => {
   isDomReady = true
   let ifrs = ['personal', 'open', 'education']
-  let ifrHeights = [1390, 1560, 870]
+  let ifrHeights = [1990, 1560, 870]
 
   const normalizeIframeHeight = (height) => {
     const parsed = parseInt(height, 10)
