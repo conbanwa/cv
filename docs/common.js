@@ -270,19 +270,25 @@ const works = [
     descriptionEN: {
       lead: 'Worked in Huawei media department on Open Harmony Next mobile application development, focusing on ArkTS/ArkWeb/ArkUI and enterprise-grade mobile delivery.',
       bullets: [
+        'Led a 5-engineer team as tech lead: owned architecture decisions, code review and release readiness, and mentored engineers on mobile and backend engineering practice.',
         'Built HarmonyOS applications and components using ArkTS/TypeScript, ArkWeb, and ArkUI declarative UI, aligned with microkernel architecture and mobile engineering best practices.',
         'Integrated mobile apps with backend services and cloud APIs, ensuring secure data flow, reliable performance, and cross-device compatibility across HarmonyOS devices.',
         'Led mobile engineering quality governance: clean architecture, unit tests, peer code reviews, branch strategy, and release readiness checks for regulated delivery.',
+        'Drove engineering standards inside the team: coding conventions, review rules and automated checks wired into the pipeline, reducing repeated defects in high-frequency maintenance modules.',
         'Resolved device and OS version issues, optimized startup, rendering, memory usage, and stability for production HarmonyOS deployments.',
+        'Coordinated with overseas stakeholders in English on requirement alignment and technical reviews.',
       ],
     },
     descriptionZH: {
       lead: '在华为媒体部门负责 Open Harmony Next 移动应用开发，聚焦 ArkTS/ArkWeb/ArkUI 及企业级移动交付。',
       bullets: [
+        '作为技术负责人带领 5 人团队：负责架构决策、代码评审与发布就绪评审，并辅导团队成员提升移动与后端工程能力。',
         '使用 ArkTS/TypeScript、ArkWeb 和 ArkUI 声明式 UI 构建 HarmonyOS 应用及组件，符合微内核架构和移动工程最佳实践。',
         '将移动应用与后端服务和云 API 集成，确保安全数据流、稳定性能和跨设备兼容性。',
         '主导移动工程质量治理：清晰架构、单元测试、同伴评审、分支策略和发布就绪检查，保障规范交付。',
+        '在团队内推行工程规范：编码约定、评审规则与流水线自动化检查，减少高频维护模块的重复缺陷。',
         '解决设备与系统版本问题，优化启动、渲染、内存使用和稳定性，支持生产环境 HarmonyOS 部署。',
+        '以英语与海外相关方对接需求对齐与技术评审。',
       ],
     },
   },
@@ -313,7 +319,8 @@ const works = [
       bullets: [
         'Maintained, upgraded and optimized systems to address high concurrency, stability and massive data challenges.',
         'Participated in business restructuring discussions, proposed feasible technical solutions, and independently authored technical documentation.',
-        'Built Go-based core frameworks, interacted with on-chain smart contracts, and managed event data using Redis and MySQL.',
+        'Built Go-based core frameworks and interacted with on-chain smart contracts; added gRPC service contracts, idempotent event handling, rate limiting / circuit breaking and GC/pprof tuning for high-concurrency paths; managed event data using Redis and MySQL.',
+        'Containerized services with Docker/Kubernetes and decoupled settlement and event pipelines through message queues, isolating burst traffic from core transaction paths.',
         'Researched decentralized technologies to optimize back-end server performance.',
       ],
     },
@@ -322,7 +329,8 @@ const works = [
       bullets: [
         '维护、升级并优化系统，以应对高并发、稳定性和海量数据挑战。',
         '参与业务重构讨论，提出可行技术方案，并独立撰写技术文档。',
-        '构建 Go 核心框架，连接链上智能合约，使用 Redis 和 MySQL 管理事件数据。',
+        '构建 Go 核心框架并连接链上智能合约；补充 gRPC 服务契约、幂等事件处理、限流熔断与 GC/pprof 调优，应对高并发链路；使用 Redis 和 MySQL 管理事件数据。',
+        '使用 Docker/Kubernetes 容器化部署，并通过消息队列解耦结算与事件链路，把突发流量隔离在核心交易链路之外。',
         '研究去中心化技术以优化后端服务器性能。',
       ],
     },
@@ -336,17 +344,23 @@ const works = [
     descriptionEN: {
       lead: 'Maintained an Android cloud server-based coordinator system, ensuring high availability.',
       bullets: [
+        'Acted as tech lead for a 5-engineer team: owned architecture decisions, task breakdown and delivery planning.',
         'Led development and maintenance of a user management platform with 100k+ daily active users.',
-        'Oversaw database maintenance, optimization and disaster recovery planning.',
+        'Oversaw database maintenance, optimization and disaster recovery planning, including slow-query, index and schema tuning on high-traffic tables.',
+        'Ran services on containerized cloud infrastructure with monitoring and alerting, and drove capacity planning and availability drills for the platform.',
         'Led business product implementation and technical research; formulated development plans and maintained technical documentation.',
+        'Coordinated with global teams in English on requirement and release alignment.',
       ],
     },
     descriptionZH: {
       lead: '维护基于 Android 云服务器的协同系统，确保高可用性。',
       bullets: [
+        '担任 5 人团队技术负责人：负责架构决策、任务拆分与交付计划。',
         '负责日活 10 万+ 的用户管理平台开发与维护。',
-        '监督数据库维护、优化与灾备规划。',
+        '监督数据库维护、优化与灾备规划，包含高流量表的慢查询、索引与表结构调优。',
+        '在容器化云基础设施上运行服务，建设监控告警，并主导容量规划与可用性演练。',
         '负责业务产品落地与技术研究；制定开发方案并维护技术文档。',
+        '以英语与全球团队对接需求与发布节奏。',
       ],
     },
   },
@@ -362,6 +376,7 @@ const works = [
         'Collaborated closely with designers, clients, and backend developers to realize product user interfaces, interaction flows, and core features end-to-end.',
         'Continuously optimized front-end user experience and page response speed, while heavily tuning backend server-side code execution and high-frequency IoT data processing efficiency.',
         'Developed, expanded, and maintained reusable front-end component libraries and high-performance backend API services.',
+        'Ingested high-frequency IoT telemetry through message queues and tuned Go service concurrency so device bursts did not degrade management-console responsiveness.',
         'Led cross-team communication and department coordination to ensure smooth and efficient delivery of responsible business modules.',
         'Technical Stack: Golang, Gin, Beego, MySQL, Vue, Ant Design, JavaScript, HTML, CSS',
       ],
@@ -372,6 +387,7 @@ const works = [
         '与设计师、客户和后端开发人员紧密协作，实现产品界面、交互流程和核心功能的端到端交付。',
         '持续优化前端用户体验和页面响应速度，同时深入调优后端服务器代码执行和高频物联网数据处理效率。',
         '开发、扩展并维护可复用前端组件库和高性能后端 API 服务。',
+        '通过消息队列承接高频物联网遥测数据，并调优 Go 服务并发，避免设备突发流量拖慢管理端响应。',
         '主导跨团队沟通与部门协调，确保负责业务模块平稳高效地交付。',
         '技术栈：Golang, Gin, Beego, MySQL, Vue, Ant Design, JavaScript, HTML, CSS',
       ],
@@ -387,7 +403,9 @@ const works = [
       lead: "Aligned with the company's product development directions, corely responsible for the architectural design, coding, and development of WEB servers.",
       bullets: [
         'Actively participated in requirement design, technical review, architecture discussion, and led full backend code refactoring and optimization.',
+        'Owned backend architecture across core products: service decomposition, API contracts and module decoupling, so feature changes stayed local instead of rippling across services.',
         'Executed high-quality unit testing to ensure delivery readiness, and troubleshot critical production environment issues, bug fixes, and performance bottlenecks in high-concurrency scenarios.',
+        'Introduced code review and unit-test gates into the delivery flow, lifting the team baseline for maintainability and release confidence.',
         'Technical Stack: Go, Gin, Python, MySQL, Vue, Bootstrap',
       ],
     },
@@ -395,7 +413,9 @@ const works = [
       lead: '根据公司产品发展方向，负责 WEB 服务器的架构设计、编码与开发。',
       bullets: [
         '积极参与需求设计、技术评审、架构讨论，并主导后端代码重构与优化。',
+        '负责核心产品的后端架构：服务拆分、API 契约与模块解耦，使功能变更局限在局部，而非牵动多个服务。',
         '执行高质量单元测试以保障交付准备，排查高并发场景下关键生产问题、Bug 修复与性能瓶颈。',
+        '把代码评审与单元测试门禁引入交付流程，提升团队可维护性与发布信心基线。',
         '技术栈：Go, Gin, Python, MySQL, Vue, Bootstrap',
       ],
     },
@@ -410,19 +430,23 @@ const works = [
     descriptionEN: {
       lead: 'ACCU provides end-to-end quality management solutions for automotive/electronics manufacturing supply chains (clients: Mercedes-Benz, BMW, Volkswagen).',
       bullets: [
-        'Developed quality inspection data management services for overseas automotive production lines.',
+        'Developed quality inspection data management services for overseas automotive production lines, handling BMW production line quality inspection data under automotive quality system requirements.',
+        'Modeled inspection results, defect categories and measurement records so plant quality teams could trace a defect back to its production batch and inspection station.',
         'Led development of a labor cost accounting system for front-line quality inspection staff.',
         'Participated in requirement design, back-end code refactoring, unit testing and production issue resolution.',
         'Deployed system localization across countries: collected regional requirements and maintained multi-language packages.',
+        'Worked directly with overseas plant quality teams in English to collect requirements, validate inspection workflows and roll out each localization release.',
       ],
     },
     descriptionZH: {
       lead: 'ACCU 提供面向汽车/电子制造供应链的端到端质量管理解决方案（客户：奔驰、宝马、大众）。',
       bullets: [
-        '为海外汽车生产线开发质量检验数据管理服务。',
+        '为海外汽车生产线开发质量检验数据管理服务，按汽车质量体系要求管理宝马产线质量检测数据。',
+        '对检验结果、缺陷分类与测量记录建模，使工厂质量团队可以把缺陷追溯到对应生产批次与检验工位。',
         '主导面向一线检验人员的人工成本核算系统开发。',
         '参与需求设计、后端代码重构、单元测试与生产问题解决。',
         '部署跨国本地化系统：收集区域需求并维护多语言包。',
+        '以英语直接对接海外工厂质量团队，收集需求、验证检验流程并推动各地本地化版本上线。',
       ],
     },
   },
@@ -435,12 +459,22 @@ const works = [
       'https://www.bing.com/th?id=OSK.by68J9786kXt3Rf2wwSHYuyJB8Aa5EajCKHT-3O4lQk&w=102&h=102&c=7&o=6&pid=SANGAM',
     descriptionEN: {
       lead: 'Verified production line product measurement data to ensure compliance with Rolls-Royce quality standards, supporting high-precision manufacturing processes.',
+      bullets: [
+        'Checked measurement records against drawing tolerances and quality standards, and flagged deviations to production engineers.',
+        'Worked with production engineers in English on measurement discrepancies and re-inspection follow-up.',
+      ],
     },
     descriptionZH: {
       lead: '校验生产线产品测量数据，确保满足劳斯莱斯质量标准，支持高精度制造流程。',
+      bullets: [
+        '按图纸公差与质量标准核对测量记录，并将偏差反馈给产线工程师。',
+        '以英语与产线工程师沟通测量偏差与复检跟进。',
+      ],
     },
   },
 ]
+
+
 const LABELS = {
   en: {
     affiliated: 'Affiliated:',
