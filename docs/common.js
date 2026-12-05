@@ -265,7 +265,7 @@ const works = [
     cls: 'Huawei',
     title: 'Open Harmony Senior Developer(OD)',
     titleZH: 'Open Harmony 高级开发工程师(OD)',
-    time: '2023/4 ~ Present',
+    time: '2023/4 ~ 2026/3',
     affiliated: 'https://pic1.zhimg.com/v2-e4d64b5e553899079c856727e6f12eae_xll.jpg',
     descriptionEN: {
       lead: 'Worked in Huawei media department on Open Harmony Next mobile application development, focusing on ArkTS/ArkWeb/ArkUI and enterprise-grade mobile delivery.',
